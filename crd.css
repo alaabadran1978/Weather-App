@@ -1,0 +1,120 @@
+
+main{
+    background-image:url(./img/banner.png);
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.navHead{
+    background-color: #1E202B;
+    
+}
+
+.navHead .nav-link {
+    color: white;
+    
+}
+
+.nav-pills{
+    --bs-nav-pills-border-radius:0.9rem;
+
+}
+
+.nav-pills .nav-link.active{
+    background:transparent;
+    border: 2px solid #009AD8;
+
+}
+
+.boxInput{
+    margin-top: 50px;
+    padding: 15px;
+    border-radius: 20px;
+    background: black !important;
+}
+.form-control{
+    border: none ;
+    box-shadow: none !important;
+   
+}
+
+
+#searchInput{
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    bottom: 5px;
+    border-radius: 15px;
+    padding: 0 40px;
+    color: white;
+   
+
+}
+
+.iconImg img{
+    width: 20px;
+    margin-left: 15px;
+}
+
+.today{
+    background: #323544;
+}
+
+.todayHeader{
+    background: #2D303D;
+
+}
+
+/* ^--- footer --------- */
+.siteFooter{
+    background: #2D303D;
+    
+}
+.boxsubscrib{
+    border-radius: 20px;
+    background: black !important;
+    width: 110% !important;
+    
+}
+#btnsub{
+position: absolute;
+top: 57px;
+right:47%;    
+border-radius: 15px;
+color: white;
+}
+.iconSocial{
+   margin-top: 40px;
+   margin-right: 10%;
+   
+   
+}
+.iconSocial i{
+    width: 40px;
+   height: 40px;
+   border-radius: 100%;
+   border:1px solid 1px;
+   background:#1E202B;
+   align-items: center;
+   display: flex;
+   justify-content: center;
+   margin-left: 10px;
+  
+}
+.iconSocial a{
+    text-decoration: none;
+}
+.iconSocial i:hover{
+    color: white;
+    background: blue;
+}
+
+.colH1{
+    font-size: 5.625rem;
+    
+}
+.sunText{
+    padding-bottom: 20px;
+}
